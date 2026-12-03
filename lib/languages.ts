@@ -1,5 +1,7 @@
 import type { Language } from "./api";
 
+export type { Language } from "./api";
+
 export const languages: { id: Language; label: string; extension: string; monaco: string }[] = [
   { id: "mini", label: "MiniLang", extension: "mini", monaco: "javascript" },
   { id: "javascript", label: "JavaScript", extension: "js", monaco: "javascript" },
